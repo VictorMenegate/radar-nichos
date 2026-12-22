@@ -1,0 +1,10 @@
+{
+  "telas": [
+    { "nome": "inicio", "rota": "/" },
+    { "nome": "categoria", "rota": "/categoria/13" },
+    { "nome": "subnichos", "rota": "/categoria/6/subnichos" },
+    { "nome": "entrada", "rota": "/categoria/13/entrada" },
+    { "nome": "comparar", "rota": "/comparar" },
+    { "nome": "movimento", "rota": "/movimento" }
+  ]
+}
